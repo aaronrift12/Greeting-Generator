@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.7);
+}
+
+button:hover {
+  background-color: #5563c1;
+}
